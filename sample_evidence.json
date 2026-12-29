@@ -1,0 +1,29 @@
+[
+  {
+    "description": "Comunicado oficial indicando alta demanda",
+    "source": "Fonte_Oficial",
+    "cluster_id": "comunicado_01",
+    "p_e_given_true": 0.78,
+    "p_e_given_false": 0.25,
+    "source_reliability": 0.90,
+    "author_bias": 0.05
+  },
+  {
+    "description": "Blog replicando o mesmo comunicado sem dado novo",
+    "source": "Blog_Repercussao",
+    "cluster_id": "comunicado_01",
+    "p_e_given_true": 0.78,
+    "p_e_given_false": 0.25,
+    "source_reliability": 0.45,
+    "author_bias": 0.75
+  },
+  {
+    "description": "Levantamento independente aponta atraso logístico",
+    "source": "Auditoria_Externa",
+    "cluster_id": "auditoria_02",
+    "p_e_given_true": 0.30,
+    "p_e_given_false": 0.70,
+    "source_reliability": 0.80,
+    "author_bias": -0.10
+  }
+]
